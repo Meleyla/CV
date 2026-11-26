@@ -1,11 +1,67 @@
 ---
-title: "CV"
+lang: es
+format:
+  typst:
+    papersize: a4
+    margin:
+      x: 1.9cm
+      y: 1.6cm
+    fontsize: 10.5pt
+    mainfont: "Times New Roman"
+    include-in-header: estilo.typ
 ---
 
-## Quarto
-
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
-
-```{r}
-1 + 1
+```{=typst}
+#encabezado(
+  "Meleyla Soroe Torres",
+  [
+    Chachapoyas, Amazonas, Perú · +51 974 976 910 \
+    #link("mailto:meleylasoroe@gmail.com")[meleylasoroe\@gmail.com] \
+    #link("https://github.com/Meleyla")[github.com/Meleyla] ·
+    #link("https://www.linkedin.com/in/[USUARIO]")[LinkedIn]
+  ],
+  "foto.jpg",
+)
 ```
+
+## Perfil profesional
+
+Estudiante de VIII ciclo de Ingeniería Agrónoma con formación en diseño experimental y análisis de datos en R. [Una frase real sobre tu experiencia en campo o proyectos.] Busco prácticas en análisis de datos y diseño de ensayos agrícolas. Disponibilidad para viajar a campo en Amazonas.
+
+## Formación académica
+
+```{=typst}
+#entrada("Universidad Nacional Toribio Rodríguez de Mendoza", "Ingeniería Agrónoma (VIII ciclo)", "[AÑO] – actual")
+```
+
+- Cursos relevantes: Diseño Experimental, Estadística Aplicada, [otros].
+
+## Experiencia y proyectos
+
+```{=typst}
+#entrada("Proyecto TidyData", "[Curso]", "2026")
+```
+
+- [Verbo + acción + resultado: qué datos organizaste, con qué herramienta].
+- Repositorio: [github.com/Meleyla/REPO](https://github.com/Meleyla/REPO)
+
+```{=typst}
+#entrada("Proyecto de Diseño de Experimentos", "[Curso]", "2026")
+```
+
+- [Diseño usado (DCA, DBCA o factorial), número de tratamientos y repeticiones, análisis realizado].
+
+## Habilidades técnicas
+
+- **Análisis de datos:** R, tidyverse, ggplot2, Quarto
+- **Diseño experimental:** DCA, DBCA, factoriales
+- **Herramientas:** Git/GitHub, Excel, ImageJ
+
+## Cursos, certificaciones e idiomas
+
+- [Nombre del curso], [institución], [año]
+- Inglés: [nivel]
+
+## Logros y proyectos destacados
+
+- [Logro o proyecto con enlace]
